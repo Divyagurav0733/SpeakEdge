@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "SpeakEdge",
+    "slug": "speakedge",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": { "resizeMode": "contain", "backgroundColor": "#08080F" },
+    "android": {
+      "package": "com.speakedge.app",
+      "adaptiveIcon": { "backgroundColor": "#7C3AED" },
+      "permissions": ["RECORD_AUDIO", "POST_NOTIFICATIONS"]
+    },
+    "ios": {
+      "bundleIdentifier": "com.speakedge.app",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "SpeakEdge needs the microphone so you can practise answering aloud.",
+        "NSSpeechRecognitionUsageDescription": "SpeakEdge uses speech recognition to turn your answer into a transcript."
+      }
+    },
+    "plugins": [
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "SpeakEdge needs the microphone so you can practise answering aloud.",
+          "speechRecognitionPermission": "SpeakEdge uses speech recognition to turn your answer into a transcript."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
