@@ -1,4 +1,5 @@
 # SpeakEdge
+<<<<<<< HEAD
 
 **Speak. Score. Get placed.**
 
@@ -211,3 +212,6 @@ The test suite covers word and filler counting, pace scoring, typed answers with
 1. **Frontend and UX:** onboarding, screens, states
 2. **Mobile and audio:** recording, speech-to-text, notifications, offline storage
 3. **Backend and scoring:** API, metrics engine, AI integration, database, documentation
+=======
+SpeakEdge is a mobile speaking coach for engineering and college students preparing for placement interviews. Students record answers to real interview questions, see a transcript, and get a 0 to 100 score on clarity, pace, and fluency, plus AI feedback and a sample improved answer. A 5minute daily drill and streak tracking keep practice consistent
+>>>>>>> a9f8c4e97b87689237f39a81817c1073350123a8
